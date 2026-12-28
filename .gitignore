@@ -1,0 +1,11 @@
+# Ignore everything under data
+data/**
+# Allow DVC metadata
+!data/**/
+!data/**/*.dvc
+*.cache
+
+#ignoring models
+
+models/**
+!models/**/*.dvc
