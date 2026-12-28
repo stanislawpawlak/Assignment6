@@ -8,4 +8,9 @@ data/**
 #ignoring models
 
 models/**
+!models/**/
 !models/**/*.dvc
+
+# To visualize directory structure 
+!data/**/.gitkeep
+!models/**/.gitkeep
