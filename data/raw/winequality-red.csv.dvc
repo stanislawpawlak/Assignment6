@@ -1,5 +1,5 @@
 outs:
-- md5: 6a883fd98624e18c0b7ce251f4fab4fb
-  size: 100951
+- md5: 55f720f9fc5894337b13d5e269dbebfa
+  size: 79472
   hash: md5
   path: winequality-red.csv
