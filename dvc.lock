@@ -5,8 +5,8 @@ stages:
     deps:
     - path: data/raw/winequality-red.csv
       hash: md5
-      md5: 55f720f9fc5894337b13d5e269dbebfa
-      size: 79472
+      md5: 6a883fd98624e18c0b7ce251f4fab4fb
+      size: 100951
     - path: src/preprocessor.py
       hash: md5
       md5: 04d46748ab0f650fbbe4a45a50117165
@@ -14,39 +14,39 @@ stages:
     outs:
     - path: data/processed/X_test.csv
       hash: md5
-      md5: 0140ba421ad870c95ecb70680c31a29f
-      size: 15471
+      md5: 5538f07423502b9cf5126e07e5bec99c
+      size: 18132
     - path: data/processed/X_train.csv
       hash: md5
-      md5: 40f26498121831752657e43c01512d02
-      size: 61413
+      md5: 9ee4750f353a0e69fce48e1565ca72a2
+      size: 72285
     - path: data/processed/y_test.csv
       hash: md5
-      md5: 7543f56123c71cf3bab1b54da10061a2
-      size: 552
+      md5: f0976cdfdd30d3fc9e9c6bfc774cc4a6
+      size: 648
     - path: data/processed/y_train.csv
       hash: md5
-      md5: 3d7d667a9fbc9547c0024e1304c73d3d
-      size: 2182
+      md5: 1438ef017c86d5de3214eae8af545075
+      size: 2566
   train:
     cmd: python3 src/train.py
     deps:
     - path: data/processed/X_test.csv
       hash: md5
-      md5: 0140ba421ad870c95ecb70680c31a29f
-      size: 15471
+      md5: 5538f07423502b9cf5126e07e5bec99c
+      size: 18132
     - path: data/processed/X_train.csv
       hash: md5
-      md5: 40f26498121831752657e43c01512d02
-      size: 61413
+      md5: 9ee4750f353a0e69fce48e1565ca72a2
+      size: 72285
     - path: data/processed/y_test.csv
       hash: md5
-      md5: 7543f56123c71cf3bab1b54da10061a2
-      size: 552
+      md5: f0976cdfdd30d3fc9e9c6bfc774cc4a6
+      size: 648
     - path: data/processed/y_train.csv
       hash: md5
-      md5: 3d7d667a9fbc9547c0024e1304c73d3d
-      size: 2182
+      md5: 1438ef017c86d5de3214eae8af545075
+      size: 2566
     - path: src/train.py
       hash: md5
       md5: 731322595efec41e72ab610e525835a2
@@ -54,9 +54,9 @@ stages:
     outs:
     - path: metrics.json
       hash: md5
-      md5: 078817699f7b569fb8659f6fdd2e1611
+      md5: 6d9b86a33db64f99183c9278357678e4
       size: 47
     - path: models/model.pkl
       hash: md5
-      md5: b1b9ebcd5d9a7ab8122bdeacf5320a58
-      size: 11860825
+      md5: 8949429bea817d53b9c710a9807fd4ca
+      size: 12772953
